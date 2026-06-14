@@ -1,0 +1,13 @@
+server:
+  tcp_port: 9000
+  udp_port: 9001
+
+health:
+  port: 8080
+
+timeouts:
+  read_timeout: 30s
+  write_timeout: 10s
+
+metrics:
+  enabled: true
